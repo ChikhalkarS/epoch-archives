@@ -2,7 +2,7 @@
  "slug": "akola",
  "id": "short1-rani",
  "episode": 2,
- "built_from_library": 9,
+ "built_from_library": 10,
  "shots": [
   {
    "n": 1,
@@ -16,7 +16,8 @@
    "angle": "high",
    "asset": "clip",
    "speaks": false,
-   "onscreen": "शिवलिंग में समा गई रानी?"
+   "onscreen": "शिवलिंग में समा गई रानी?",
+   "cap": ""
   },
   {
    "n": 2,
@@ -30,7 +31,8 @@
    "angle": "low",
    "asset": "clip",
    "speaks": true,
-   "onscreen": "आर्काइव फ़ाइल्स · फ़ाइल 002"
+   "onscreen": "आर्काइव फ़ाइल्स · फ़ाइल 002",
+   "cap": ""
   },
   {
    "n": 3,
@@ -44,7 +46,8 @@
    "angle": "low",
    "asset": "clip",
    "speaks": true,
-   "onscreen": "आज: अकोला"
+   "onscreen": "आज: अकोला",
+   "cap": ""
   },
   {
    "n": 4,
@@ -58,7 +61,8 @@
    "angle": "eye",
    "asset": "still",
    "speaks": false,
-   "onscreen": "लोक-कथा: राजा अकोलसिंह"
+   "onscreen": "लोक-कथा: राजा अकोलसिंह",
+   "cap": ""
   },
   {
    "n": 5,
@@ -72,7 +76,8 @@
    "angle": "high",
    "asset": "still",
    "speaks": false,
-   "onscreen": "अकोला"
+   "onscreen": "अकोला",
+   "cap": ""
   },
   {
    "n": 6,
@@ -86,7 +91,8 @@
    "angle": "eye",
    "asset": "clip",
    "speaks": false,
-   "onscreen": "आधी रात..."
+   "onscreen": "आधी रात...",
+   "cap": ""
   },
   {
    "n": 7,
@@ -100,7 +106,8 @@
    "angle": "low",
    "asset": "still",
    "speaks": false,
-   "onscreen": "शक 🤨"
+   "onscreen": "शक 🤨",
+   "cap": ""
   },
   {
    "n": 8,
@@ -114,7 +121,8 @@
    "angle": "ots",
    "asset": "clip",
    "speaks": false,
-   "onscreen": "पीछा..."
+   "onscreen": "पीछा...",
+   "cap": ""
   },
   {
    "n": 9,
@@ -128,7 +136,8 @@
    "angle": "eye",
    "asset": "clip",
    "speaks": true,
-   "onscreen": "ट्विस्ट ⚡"
+   "onscreen": "ट्विस्ट ⚡",
+   "cap": ""
   },
   {
    "n": 10,
@@ -142,7 +151,8 @@
    "angle": "high",
    "asset": "still",
    "speaks": false,
-   "onscreen": "कोई नहीं था"
+   "onscreen": "कोई नहीं था",
+   "cap": ""
   },
   {
    "n": 11,
@@ -156,7 +166,8 @@
    "angle": "eye",
    "asset": "clip",
    "speaks": false,
-   "onscreen": "राजेश्वर शिव मंदिर 🙏"
+   "onscreen": "राजेश्वर शिव मंदिर 🙏",
+   "cap": ""
   },
   {
    "n": 12,
@@ -170,7 +181,8 @@
    "angle": "low",
    "asset": "clip",
    "speaks": true,
-   "onscreen": "सोचो... 🤔"
+   "onscreen": "सोचो... 🤔",
+   "cap": ""
   },
   {
    "n": 13,
@@ -184,7 +196,8 @@
    "angle": "profile",
    "asset": "still",
    "speaks": false,
-   "onscreen": "प्रार्थना"
+   "onscreen": "प्रार्थना",
+   "cap": ""
   },
   {
    "n": 14,
@@ -198,7 +211,8 @@
    "angle": "eye",
    "asset": "still",
    "speaks": false,
-   "onscreen": "“मुझे अपने में समा लो”"
+   "onscreen": "“मुझे अपने में समा लो”",
+   "cap": ""
   },
   {
    "n": 15,
@@ -212,7 +226,8 @@
    "angle": "high",
    "asset": "clip",
    "speaks": false,
-   "onscreen": "लोक-कथा"
+   "onscreen": "लोक-कथा",
+   "cap": ""
   },
   {
    "n": 16,
@@ -226,7 +241,8 @@
    "angle": "eye",
    "asset": "still",
    "speaks": false,
-   "onscreen": "आज भी..."
+   "onscreen": "आज भी...",
+   "cap": ""
   },
   {
    "n": 17,
@@ -240,7 +256,8 @@
    "angle": "top",
    "asset": "still",
    "speaks": false,
-   "onscreen": "इतिहास ❌ लोक-कथा ✅"
+   "onscreen": "इतिहास ❌ लोक-कथा ✅",
+   "cap": ""
   },
   {
    "n": 18,
@@ -254,7 +271,8 @@
    "angle": "low",
    "asset": "clip",
    "speaks": true,
-   "onscreen": "सच या कहानी? 👇"
+   "onscreen": "सच या कहानी? 👇",
+   "cap": ""
   },
   {
    "n": 19,
@@ -268,7 +286,8 @@
    "angle": "eye",
    "asset": "clip",
    "speaks": true,
-   "onscreen": "फ़ॉलो करें ➕"
+   "onscreen": "फ़ॉलो करें ➕",
+   "cap": ""
   },
   {
    "n": 20,
@@ -282,7 +301,8 @@
    "angle": "low",
    "asset": "clip",
    "speaks": true,
-   "onscreen": "अगला शहर कौन सा? 👇"
+   "onscreen": "अगला शहर कौन सा? 👇",
+   "cap": ""
   }
  ]
 }

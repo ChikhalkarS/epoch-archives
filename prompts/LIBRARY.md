@@ -1,4 +1,4 @@
-# Prompt library (v9, 2026-11-28)
+# Prompt library (v10, 2026-11-28)
 
 <!-- Built from prompts/library.json by tools/build-shorts.mjs. Edit the JSON, not this file. -->
 
@@ -391,3 +391,9 @@ Motion: Locked camera. He looks into the lens; when he finishes he gives a slow 
 {SUTRADHAR}'s face close to the camera, lit only by the lantern held just below frame, golden-amber eyes over the brass rims of his spectacles, deep shadow on one side of his face
 ```
 Motion: Very slow push-in. He leans a little closer, eyes narrowing as if sharing a secret.
+
+### evidence_close (v1) - ECU / top / clip
+```
+top-down extreme close-up of an old document on a lamp-lit archive desk: {document_visual}; the clawed grey-furred paw of {SUTRADHAR} slides a round brass magnifying glass over one line of the page, and that line glows warm amber under the lens while the rest of the page stays in sepia shadow
+```
+Motion: Locked top-down camera with a very slow push-in. The paw slides the magnifying glass into place over one line and stops; the line under the glass brightens. End holding on the glowing line under the lens. No face in frame.

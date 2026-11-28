@@ -1,5 +1,5 @@
 {
-  "library_version": 9,
+  "library_version": 10,
   "updated": "2026-11-28",
   "rule": "Single source of truth for every image/clip prompt. Always keep the latest best version here; bump the item's version and add a line to prompts/CHANGELOG.md. Episode files are built from this by tools/build-shorts.mjs.",
   "style": {
@@ -403,6 +403,16 @@
       "speaks": true,
       "prompt": "{SUTRADHAR}'s face close to the camera, lit only by the lantern held just below frame, golden-amber eyes over the brass rims of his spectacles, deep shadow on one side of his face",
       "motion": "Very slow push-in. He leans a little closer, eyes narrowing as if sharing a secret."
+    },
+    "evidence_close": {
+      "version": 1,
+      "size": "ECU",
+      "angle": "top",
+      "asset": "clip",
+      "speaks": false,
+      "prompt": "top-down extreme close-up of an old document on a lamp-lit archive desk: {document_visual}; the clawed grey-furred paw of {SUTRADHAR} slides a round brass magnifying glass over one line of the page, and that line glows warm amber under the lens while the rest of the page stays in sepia shadow",
+      "motion": "Locked top-down camera with a very slow push-in. The paw slides the magnifying glass into place over one line and stops; the line under the glass brightens. End holding on the glowing line under the lens. No face in frame.",
+      "_use": "Evidence close-up (owner 2026-11-28): the moment the real document proves the claim. The page itself stays unreadable squiggles; the exact words or source go in the shot's `onscreen` label (e.g. '1668 चार्टर: £10/साल'). Use once per Short at the reveal or payoff."
     }
   },
   "flow": {
@@ -416,7 +426,55 @@
       "text": "Text to Video (not used: every shot carries the style key)."
     },
     "audio_rule": "Non-speaking shots: ambient sound only, ending 'No music, no speech.' Speaking shots (SUTRADHAR on screen with a line): the exact Hindi line as dialogue, voice only. The edit mutes Flow's voice and lip-syncs the clip to the ElevenLabs line.",
-    "style_line": "STYLE, identical in every shot: 2D hand-drawn digital cartoon in a modern noir graphic-novel look, like frames from one animated series. Every shape, including hands, faces, fur, objects and backgrounds, is drawn with bold, clean, uniform black ink outlines and filled with flat cel colour plus one or two hard-edged shadow tones; soft gradient only inside the deepest shadows. Fur and hair are crisp jagged ink strokes. Hands and skin are simple drawn shapes with ink outlines and flat colour, smooth, without pores or wrinkles. Materials such as wax, brass, wood, cloth and water are drawn as flat shapes with one hard white highlight, matte, never glossy. Lighting: one warm amber lamp key light, deep charcoal and sepia shadows, a thin warm rim light on edges, high contrast. Palette: amber, sepia, charcoal, maroon, indigo, brass and ochre, with turquoise only for sea water."
+    "style_line": "STYLE, identical in every shot: 2D hand-drawn digital cartoon in a modern noir graphic-novel look, like frames from one animated series. Every shape, including hands, faces, fur, objects and backgrounds, is drawn with bold, clean, uniform black ink outlines and filled with flat cel colour plus one or two hard-edged shadow tones; soft gradient only inside the deepest shadows. Fur and hair are crisp jagged ink strokes. Hands and skin are simple drawn shapes with ink outlines and flat colour, smooth, without pores or wrinkles. Materials such as wax, brass, wood, cloth and water are drawn as flat shapes with one hard white highlight, matte, never glossy. Lighting: one warm amber lamp key light, deep charcoal and sepia shadows, a thin warm rim light on edges, high contrast. Palette: amber, sepia, charcoal, maroon, indigo, brass and ochre, with turquoise only for sea water.",
+    "block_safe": {
+      "version": 1,
+      "_rule": "Wording that keeps Flow/Imagen from refusing a prompt as a 'third-party content' match (owner 2026-11-28, decision 38). The build adds `opening` to every Flow prompt and warns on any `banned` word.",
+      "opening": "All characters and designs in this shot are original characters created for this series.",
+      "banned": [
+        "Disney",
+        "Pixar",
+        "DreamWorks",
+        "Ghibli",
+        "Looney",
+        "Fleischer",
+        "Hanna-Barbera",
+        "Cartoon Network",
+        "Marvel",
+        "DC Comics",
+        "Netflix",
+        "Warner",
+        "Nickelodeon",
+        "Aardman",
+        "rubber-hose",
+        "rubber hose",
+        "pie-cut",
+        "1930s cartoon",
+        "1940s cartoon",
+        "Big Bad Wolf",
+        "Zootopia",
+        "Kung Fu Panda",
+        "Fantastic Mr",
+        "Quiet Wolf",
+        "QuietWolf",
+        "Coca-Cola",
+        "Pepsi",
+        "Nike",
+        "Apple logo"
+      ],
+      "rules": [
+        "Never name a studio, film, show, era style or known character; describe the look only with the library style block.",
+        "Products, signs and labels are fictional or blank; never draw a real logo. Real companies are named only in the narration.",
+        "Gloves, clothing and props are described as in the library, never as a famous character's trademark item."
+      ],
+      "refusal_fix": [
+        "Keep the shot identical and change only the smallest thing.",
+        "Step 1: remove the extra scene words added for that shot (not the style block or the lock).",
+        "Step 2: if still refused, change one small non-identity detail of the blocked element (prop colour, background object, pose).",
+        "Step 3: if SUTRADHAR himself triggers it, change one small detail of his design (e.g. stole shade); that change goes into the library lock and every later shot, never one shot only.",
+        "Log the fix in prompts/CHANGELOG.md, bump the item version, rebuild."
+      ]
+    }
   },
   "consistency_rule": "Every prompt that shows a character carries, verbatim: its reference sheet (attached), its role line, its scene_tag, and its lock. Never paraphrase a lock; change it only here (version + changelog).",
   "speech": {

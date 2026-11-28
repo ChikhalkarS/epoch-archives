@@ -52,6 +52,7 @@ function expandShot(shot, intro) {
     if (!t) throw new Error(`Unknown narrator shot template: ${s.narrator}`);
     const vars = { ...charTags, ...(s.vars || {}) };
     prompt = fill(t.prompt, vars); motion = fill(t.motion, vars);
+    const left = `${prompt} ${motion}`.match(/\{\w+\}/g); if (left) warnings.push(`${s.narrator} shot "${(s.vo || '').slice(0, 20)}": missing vars ${[...new Set(left)].join(', ')}`);
     size = size || t.size; angle = angle || t.angle; asset = asset || t.asset;
     s.template = `${s.narrator} v${t.version}`;
     if (s.speaks === undefined) s.speaks = !!t.speaks;
@@ -72,6 +73,14 @@ function expandShot(shot, intro) {
   return s;
 }
 
+const NUM_RE = /\d|सौ|हज़ार|हजार|लाख|करोड़|दस|बीस|तीस|चालीस|पचास|साठ|सत्तर|अस्सी|नब्बे|\bदो\b|तीन|चार|पाँच|पांच|छह|सात|आठ|\bनौ\b|ग्यारह|बारह|पंद्रह|पहला|पहली|आधा|आधी/;
+// decision 38: block-safe wording (prompts/library.json -> flow.block_safe)
+const BS = lib.flow.block_safe || { opening: '', banned: [] };
+function blockSafe(id, text) {
+  const hit = BS.banned.filter((b) => text.toLowerCase().includes(b.toLowerCase()));
+  if (hit.length) warnings.push(`${id}: block-risk words in the Flow prompt: ${hit.join(', ')} (see flow.block_safe)`);
+}
+
 function check(sh, shots) {
   const w = shots.reduce((a, s) => a + words(s.tts), 0);
   const roles = shots.map((s) => s.role);
@@ -81,9 +90,21 @@ function check(sh, shots) {
   if (!roles.includes('comment')) warnings.push(`${sh.id}: comment question missing`);
   if (roles[roles.length - 1] !== 'follow' || shots[shots.length - 1].vo !== T.city_ask_line || shots[shots.length - 2].vo !== T.follow_line) warnings.push(`${sh.id}: must end with the two outro lines (@follow, @cityask)`);
   if (w < 140 || w > 175) warnings.push(`${sh.id}: ${w} words (target 140-165, max 175)`);
+  // decision 38: number in the hook, one evidence close-up, one quotable takeaway line (skip_checks for Shorts approved before the rule)
+  const skip = sh.skip_checks || [];
+  const hookText = shots.filter((s) => s.role === 'hook').map((s) => `${s.vo} ${s.onscreen || ''}`).join(' ');
+  if (!skip.includes('hook_number') && !NUM_RE.test(hookText)) warnings.push(`${sh.id}: hook has no concrete number or date (decision 38)`);
+  if (!skip.includes('evidence') && !shots.some((s) => s.narrator === 'evidence_close' || s.evidence)) warnings.push(`${sh.id}: no evidence close-up (narrator "evidence_close", or "evidence": true on a custom document shot)`);
+  if (!skip.includes('takeaway')) {
+    const tk = shots.filter((s) => s.role === 'takeaway');
+    if (!tk.length) warnings.push(`${sh.id}: no one-line takeaway (role "takeaway", before the comment question)`);
+    else if (words(tk[0].vo) > 10) warnings.push(`${sh.id}: takeaway is ${words(tk[0].vo)} words; keep it quotable (10 or fewer)`);
+  }
   shots.forEach((s, i) => {
     if (words(s.tts) > 20) warnings.push(`${sh.id} shot ${i + 1}: ${words(s.tts)} words in one shot; split the line`);
-    if (s.role !== 'brand' && s.role !== 'follow' && s.role !== 'hook' && !s.facts?.length && !['interaction', 'comment', 'outro', 'twist', 'payoff'].includes(s.role)) warnings.push(`${sh.id} shot ${i + 1}: story line without a fact ID`);
+    if (s.role !== 'brand' && s.role !== 'follow' && s.role !== 'hook' && !s.facts?.length && !['interaction', 'comment', 'outro', 'twist', 'payoff', 'takeaway'].includes(s.role)) warnings.push(`${sh.id} shot ${i + 1}: story line without a fact ID`);
+    // decision 38: a date or number gets its own short beat
+    if (!skip.includes('number_beats') && /\d{3,4}/.test(s.onscreen || '') && words(s.vo) > 10) warnings.push(`${sh.id} shot ${i + 1}: date/number inside a ${words(s.vo)}-word line; give it its own beat (2-7 words)`);
     if (i === 0) return;
     const p = shots[i - 1];
     const jump = Math.abs(RUNGS.indexOf(s.size) - RUNGS.indexOf(p.size));
@@ -187,7 +208,7 @@ function renderShort(sh) {
   L.push('');
   fs.writeFileSync(path.join(root, `shorts/${slug}/${sh.id}.md`), L.join('\n'));
   fs.writeFileSync(path.join(root, `shorts/${slug}/${sh.id}-voice.txt`), shots.map((s) => s.tts).join('\n') + '\n');
-  fs.writeFileSync(path.join(root, `shorts/${slug}/${sh.id}.shots.json`), JSON.stringify({ slug, id: sh.id, episode: sh.episode, built_from_library: lib.library_version, shots: shots.map((s, i) => ({ n: i + 1, sid: `${sh.id.split('-')[0]}-s${String(i + 1).padStart(2, '0')}`, role: s.role, vo: s.vo, tts: s.tts, words: words(s.tts), est: s.est, size: s.size, angle: s.angle, asset: s.asset, speaks: !!s.speaks, onscreen: s.onscreen || '' })) }, null, 1) + '\n');
+  fs.writeFileSync(path.join(root, `shorts/${slug}/${sh.id}.shots.json`), JSON.stringify({ slug, id: sh.id, episode: sh.episode, built_from_library: lib.library_version, shots: shots.map((s, i) => ({ n: i + 1, sid: `${sh.id.split('-')[0]}-s${String(i + 1).padStart(2, '0')}`, role: s.role, vo: s.vo, tts: s.tts, words: words(s.tts), est: s.est, size: s.size, angle: s.angle, asset: s.asset, speaks: !!s.speaks, onscreen: s.onscreen || '', cap: s.cap || '' })) }, null, 1) + '\n');
   renderFlow(sh, shots);
   const uses = shots.flatMap((s, i) => s.chars.map((k) => [k, `${sh.id.split('-')[0]}-s${String(i + 1).padStart(2, '0')} (${s.size} ${s.angle}, ${s.asset})`]));
   return { id: sh.id, words: w, shots: shots.length, clips, uses };
@@ -198,7 +219,7 @@ function renderShort(sh) {
 const modeOf = (s) => (s.asset === 'still' ? 'image' : 'ingredients');
 const attachOf = (s) => [ST.style_key.file, ...s.chars.map(sheetOf)];
 function flowPrompt(s) {
-  const P = [ST.master];
+  const P = [ST.master, BS.opening];
   const refs = attachOf(s);
   const word = modeOf(s) === 'image' ? 'Reference image' : 'Ingredient';
   P.push(`${word} 1 ${ST.style_key.role}`);
@@ -222,6 +243,7 @@ function flowPrompt(s) {
   }
   if (refs.length > 3) warnings.push(`${s.sid || s.vo.slice(0, 20)}: ${refs.length} references; Flow takes 3 (style key + 2 characters)`);
   const out = noIds(P.filter(Boolean).join(' ').replace(/\s+/g, ' ').trim());
+  blockSafe(s.sid || s.vo.slice(0, 20), out);
   return out;
 }
 

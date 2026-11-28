@@ -2,7 +2,7 @@
 
 **This page is the current rulebook. Read it before any work. If an older file says something different, this page wins.**
 Every new owner decision: add a dated row to `studio/DECISIONS.md` **and** update the matching section here in the same commit.
-Last updated: 2026-11-28 (decisions 30-37).
+Last updated: 2026-11-28 (decisions 30-38).
 
 ## 1. Brand
 | Item | Rule |
@@ -25,6 +25,7 @@ Last updated: 2026-11-28 (decisions 30-37).
 **Shorts / Reels (current focus)**
 - 9:16, 1080x1920, about 60-65 s after the 1.2x voice speed-up, **150-175 spoken words**, one narration line = one shot (1-18 words), about 15 Flow clips + stills.
 - Fixed order: **Hook** (0-3 s, never the welcome) → **Intro**: "स्वागत है आर्काइव फ़ाइल्स में, ये है फ़ाइल नंबर <N>।" + "आज की कहानी, <city> की।" → **Story** (a turn every few lines, "लेकिन ट्विस्ट तो यहाँ है।") → **Viewer line** (40-60%) → **Payoff** → **Comment question** + "कमेंट में लिखो" → **Outro**: "ऐसी ही अनसुनी कहानियों के लिए, फ़ॉलो करो।" + "और कमेंट में बताओ, अगली कहानी किस शहर की हो?" (तुम-form, owner 2026-11-28). No next-city teaser.
+- **Inside every Short (decision 38):** the hook carries a **concrete number or date**; dates and numbers get **their own short line** (2-7 words); story arc = setting/problem → one person or document → struggle → key date → setback → outcome → proof → today's number; one **evidence close-up** (shot `evidence_close`: the real document under SUTRADHAR's magnifying glass, its name or quote as the on-screen label); a one-line **takeaway** (≤ 10 words, role `takeaway`) before the comment question. The build warns when any is missing.
 - SUTRADHAR on intro, twist cut-ins, viewer line, comment ask and outro (shot bank, never the same template twice in a row). Story shots show people as people.
 - Post at **18:00 IST**, order in `shorts/SCHEDULE.md`. Upload as "not made for kids".
 - Built with `/make-short <city>` → `shorts/<city>/`.
@@ -33,6 +34,7 @@ Last updated: 2026-11-28 (decisions 30-37).
 
 ## 4. Look (video)
 - **2D noir graphic-novel cartoon** only: thick black ink outlines, flat cel colour, amber lamp light vs charcoal/sepia. Never claymation, 3D or photoreal.
+- **Block-safe wording (decision 38):** never name a studio, film, show, era style or known character; products and labels fictional or blank, no real logos. Every prompt carries the "original characters" line; the build warns on banned words (`prompts/library.json` → `flow.block_safe`). On a refusal: change only the smallest thing; a character change goes into its library lock for every shot (`flow/CHROME-PROMPTS.md`).
 - Every prompt: master style first + style anchor last (`prompts/library.json` → `style`). The style key image `prompts/style/style-key.png` is attachment 1 on every shot; max 3 attachments (style key + 2 characters). No Text-to-Video.
 - Characters only from the library (sheet + lock line inserted by the build). Never write a character ID in prompt text.
 - Vertical framing: face in the upper-middle third, top 12% / bottom 20% clear for captions. Adjacent shots change size by 2 steps or change angle.
@@ -46,7 +48,7 @@ Last updated: 2026-11-28 (decisions 30-37).
 | Lip-sync | When SUTRADHAR's face is on screen saying his line, Flow gets the exact line; assembly mutes Flow's voice and retimes the clip to the ElevenLabs line |
 | Mix | Voice full, Flow ambience 20%, royalty-free music 12%, master -14 LUFS |
 | Licence | ElevenLabs FREE plan = non-commercial: attribution "Voice: ElevenLabs (elevenlabs.io)" in every description; upgrade or switch before monetising |
-| Captions | Burned-in Hindi, Noto Sans Devanagari Bold (SIL OFL) |
+| Captions | Burned-in Hindi, Noto Sans Devanagari Bold (SIL OFL), **1-5 words at a time**; a shot's `cap` field can force a split (a date or punchline alone) (decision 38) |
 
 ## 6. Language
 - **Casual everyday Hindi in तुम-form** (सोचो, देखो, याद रखो, लिखो), light natural Hinglish (ट्विस्ट, सीन, लिस्ट). Simple enough for a 14-year-old.

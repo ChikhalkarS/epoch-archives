@@ -319,7 +319,14 @@
         ],
         "yt_description": "अकोला की एक लोक-कथा: कहते हैं, राजा अकोलसिंह की रानी आधी रात राजेश्वर शिव मंदिर जाती थी, और एक रात शिवलिंग में समा गई। ये इतिहास नहीं, लोक-कथा है। आर्काइव फ़ाइल्स, फ़ाइल 002.\nSources: Akola folklore as recorded in local accounts (see Akola Fort, Akola District Gazetteer references).\n#akola #vidarbha #shorts",
         "ig_caption": "कहते हैं, अकोला की एक रानी... शिवलिंग में समा गई 🙏\nआर्काइव फ़ाइल्स · फ़ाइल 002 🐺\nये इतिहास नहीं, लोक-कथा है।\nतुम्हें क्या लगता है, सच या सिर्फ़ कहानी? और अगली कहानी किस शहर की हो? 👇\nऐसी ही अनसुनी कहानियों के लिए फ़ॉलो करो!\n\n#akola #vidarbha #maharashtra #lokkatha #historyinhindi #reels #archivefiles"
-      }
+      },
+      "skip_checks": [
+        "hook_number",
+        "evidence",
+        "takeaway",
+        "number_beats"
+      ],
+      "_skip_checks_note": "Gate 1 approved and voiced before decision 38 (2026-11-28); new checks skipped so the approved script and voice stay unchanged."
     }
   ]
 }

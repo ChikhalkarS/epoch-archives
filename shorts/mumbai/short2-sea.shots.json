@@ -2,7 +2,7 @@
  "slug": "mumbai",
  "id": "short2-sea",
  "episode": 3,
- "built_from_library": 9,
+ "built_from_library": 10,
  "shots": [
   {
    "n": 1,
@@ -16,7 +16,8 @@
    "angle": "low",
    "asset": "clip",
    "speaks": false,
-   "onscreen": "ये ज़मीन कभी समंदर थी!"
+   "onscreen": "ये ज़मीन कभी समंदर थी!",
+   "cap": ""
   },
   {
    "n": 2,
@@ -30,7 +31,8 @@
    "angle": "top",
    "asset": "clip",
    "speaks": false,
-   "onscreen": "समंदर!"
+   "onscreen": "समंदर!",
+   "cap": ""
   },
   {
    "n": 3,
@@ -44,7 +46,8 @@
    "angle": "low",
    "asset": "clip",
    "speaks": true,
-   "onscreen": "आर्काइव फ़ाइल्स · फ़ाइल 003"
+   "onscreen": "आर्काइव फ़ाइल्स · फ़ाइल 003",
+   "cap": ""
   },
   {
    "n": 4,
@@ -58,7 +61,8 @@
    "angle": "low",
    "asset": "clip",
    "speaks": true,
-   "onscreen": "आज: मुंबई"
+   "onscreen": "आज: मुंबई",
+   "cap": ""
   },
   {
    "n": 5,
@@ -72,7 +76,8 @@
    "angle": "top",
    "asset": "still",
    "speaks": false,
-   "onscreen": "7 टापू"
+   "onscreen": "7 टापू",
+   "cap": ""
   },
   {
    "n": 6,
@@ -86,7 +91,8 @@
    "angle": "eye",
    "asset": "clip",
    "speaks": false,
-   "onscreen": "ज्वार = बाढ़"
+   "onscreen": "ज्वार = बाढ़",
+   "cap": ""
   },
   {
    "n": 7,
@@ -100,7 +106,8 @@
    "angle": "low",
    "asset": "clip",
    "speaks": true,
-   "onscreen": "मुंबई में हैं? 📍"
+   "onscreen": "मुंबई में हैं? 📍",
+   "cap": ""
   },
   {
    "n": 8,
@@ -114,7 +121,8 @@
    "angle": "top",
    "asset": "still",
    "speaks": false,
-   "onscreen": "अपना इलाक़ा 👇"
+   "onscreen": "अपना इलाक़ा 👇",
+   "cap": ""
   },
   {
    "n": 9,
@@ -128,7 +136,8 @@
    "angle": "high",
    "asset": "still",
    "speaks": true,
-   "onscreen": "शायद समंदर था!"
+   "onscreen": "शायद समंदर था!",
+   "cap": ""
   },
   {
    "n": 10,
@@ -142,7 +151,8 @@
    "angle": "eye",
    "asset": "clip",
    "speaks": false,
-   "onscreen": "1782"
+   "onscreen": "1782",
+   "cap": ""
   },
   {
    "n": 11,
@@ -156,7 +166,8 @@
    "angle": "low",
    "asset": "still",
    "speaks": false,
-   "onscreen": "हॉर्नबी वेलार्ड"
+   "onscreen": "हॉर्नबी वेलार्ड",
+   "cap": ""
   },
   {
    "n": 12,
@@ -170,7 +181,8 @@
    "angle": "eye",
    "asset": "still",
    "speaks": false,
-   "onscreen": "कहते हैं..."
+   "onscreen": "कहते हैं...",
+   "cap": ""
   },
   {
    "n": 13,
@@ -184,7 +196,8 @@
    "angle": "high",
    "asset": "still",
    "speaks": false,
-   "onscreen": "लोक-कथा ✨"
+   "onscreen": "लोक-कथा ✨",
+   "cap": ""
   },
   {
    "n": 14,
@@ -198,7 +211,8 @@
    "angle": "low",
    "asset": "still",
    "speaks": false,
-   "onscreen": "महालक्ष्मी मंदिर"
+   "onscreen": "महालक्ष्मी मंदिर",
+   "cap": ""
   },
   {
    "n": 15,
@@ -212,7 +226,8 @@
    "angle": "eye",
    "asset": "clip",
    "speaks": true,
-   "onscreen": "लोक-कथा"
+   "onscreen": "लोक-कथा",
+   "cap": ""
   },
   {
    "n": 16,
@@ -226,7 +241,8 @@
    "angle": "low",
    "asset": "still",
    "speaks": false,
-   "onscreen": "कॉज़वे"
+   "onscreen": "कॉज़वे",
+   "cap": ""
   },
   {
    "n": 17,
@@ -240,7 +256,8 @@
    "angle": "top",
    "asset": "clip",
    "speaks": false,
-   "onscreen": "7 ➜ 1"
+   "onscreen": "7 ➜ 1",
+   "cap": ""
   },
   {
    "n": 18,
@@ -254,7 +271,8 @@
    "angle": "high",
    "asset": "still",
    "speaks": false,
-   "onscreen": "आज भी: कोस्टल रोड"
+   "onscreen": "आज भी: कोस्टल रोड",
+   "cap": ""
   },
   {
    "n": 19,
@@ -268,7 +286,8 @@
    "angle": "low",
    "asset": "clip",
    "speaks": true,
-   "onscreen": "बसाई नहीं..."
+   "onscreen": "बसाई नहीं...",
+   "cap": ""
   },
   {
    "n": 20,
@@ -282,7 +301,8 @@
    "angle": "high",
    "asset": "clip",
    "speaks": false,
-   "onscreen": "समंदर से छीनी गई 🌊"
+   "onscreen": "समंदर से छीनी गई 🌊",
+   "cap": ""
   },
   {
    "n": 21,
@@ -296,7 +316,8 @@
    "angle": "eye",
    "asset": "clip",
    "speaks": false,
-   "onscreen": "सही या ग़लत?"
+   "onscreen": "सही या ग़लत?",
+   "cap": ""
   },
   {
    "n": 22,
@@ -310,7 +331,8 @@
    "angle": "low",
    "asset": "clip",
    "speaks": true,
-   "onscreen": "कमेंट 👇"
+   "onscreen": "कमेंट 👇",
+   "cap": ""
   },
   {
    "n": 23,
@@ -324,7 +346,8 @@
    "angle": "eye",
    "asset": "clip",
    "speaks": true,
-   "onscreen": "फ़ॉलो करें ➕"
+   "onscreen": "फ़ॉलो करें ➕",
+   "cap": ""
   },
   {
    "n": 24,
@@ -338,7 +361,8 @@
    "angle": "low",
    "asset": "clip",
    "speaks": true,
-   "onscreen": "अगला शहर कौन सा? 👇"
+   "onscreen": "अगला शहर कौन सा? 👇",
+   "cap": ""
   }
  ]
 }

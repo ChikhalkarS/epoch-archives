@@ -143,10 +143,14 @@ function buildSubs() {
     const label = (s.onscreen || '').replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu, '').replace(/\s+/g, ' ').trim(); // emoji have no glyphs in the burned-in font
     if (labels && label) L.push(`Dialogue: 1,${assTime(start)},${assTime(end)},Label,,0,0,0,,${label}`);
     if (!captions) return;
-    // 2-4 word chunks, timed by character share inside the line (word-by-word feel, readable on a phone)
+    // Captions 1-5 words at a time (decision 38), timed by character share inside the line.
+    // A shot's "cap" field ("सोलह सौ इकसठ / बॉम्बे / दहेज में") sets the chunks by hand, e.g. a date or punchline alone.
+    // Otherwise: a line of 5 words or fewer shows whole; longer lines go in 2-4 word chunks.
     const w = text.split(' ');
-    const chunks = [];
-    for (let k = 0; k < w.length;) { const take = w.length - k === 4 ? 4 : Math.min(3, w.length - k); chunks.push(w.slice(k, k + take).join(' ')); k += take; }
+    let chunks = [];
+    if (s.cap) chunks = clean(s.cap).split(' / ').map((c) => c.trim()).filter(Boolean);
+    else if (w.length <= 5) chunks = [text];
+    else for (let k = 0; k < w.length;) { const take = w.length - k === 4 ? 4 : Math.min(3, w.length - k); chunks.push(w.slice(k, k + take).join(' ')); k += take; }
     const chars = chunks.reduce((a, c) => a + c.length, 0) || 1;
     const speakEnd = Math.max(start + 0.3, end - 0.15);
     let t = start + 0.05;

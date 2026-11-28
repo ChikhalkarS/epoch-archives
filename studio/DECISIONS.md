@@ -46,6 +46,8 @@ Newest at the bottom. The file named in each row has the detail. Claude reads th
 
 | 37 | 2026-11-28 | Voice speed: every ElevenLabs take is sped up 1.2x (pitch kept) before timing and assembly. Akola फ़ाइल 002: 75.3 s → 62.8 s. |
 
+| 38 | 2026-11-28 | Adopted five process ideas from an outside "product-truth" master prompt (its characters, set, topic and sign-off are NOT used): (1) block-safe Flow wording + refusal-fix routine, (2) one evidence close-up per Short, (3) story arc + one quotable takeaway line + a number in the hook, (4) dates/numbers as their own short beats, (5) captions 1-5 words. Build checks added; Akola फ़ाइल 002 exempt (approved and voiced before this rule) | `studio/PLAYBOOK.md` §3-5, `prompts/library.json` v10 |
+
 ## Open (waiting for the owner)
 - **One brand name everywhere** (channel name, description, banner, spoken welcome): Wolfy Files or Bhediya Files.
 - Gate 1 approval of the Bhopal long-video script (`episodes/ep01-bhopal-jheel/script_hi.md`).

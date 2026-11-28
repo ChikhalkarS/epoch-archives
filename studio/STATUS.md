@@ -1,6 +1,6 @@
 # Status and plan (read this first in every new session)
 
-**Last updated:** 2026-11-28 · **Next review:** start of the next session
+**Last updated:** 2026-11-28 (evening) · **Next review:** start of the next session
 Rules: the current rulebook is `studio/PLAYBOOK.md`; decisions live in `studio/DECISIONS.md`; brand and roadmap in `studio/VISION.md`. Update this file at the end of every working session: what was done (dated), and move the plan forward.
 
 ## Where we are (as of 2026-11-27)
@@ -11,11 +11,14 @@ Rules: the current rulebook is `studio/PLAYBOOK.md`; decisions live in `studio/D
 | Characters made in Flow | Sutradhar wolf close-up ✅ (approved). Sultan lion close-up ✅ (approved). Archive room ✅. Sheets: confirm both are saved as ingredients |
 | **फ़ाइल 001** (Bhopal lost lake Short) | Script v5 (story-first, 11 clips) ✅. Flow prompts ✅ (pass `validate.py`). **One sample of clips generated in Flow** ✅. **ElevenLabs voice audio generated (free tier)** ✅. **Editing not done yet** ⏳ (`tools/finish_short.mjs` is ready and tested) |
 | Bhopal long video | Research ✅, script ✅ (casual tone), 87 Flow prompts ✅. **Waiting for Gate 1 approval.** Not generated |
-| YouTube | Channel live: **Wolfy Files**, https://www.youtube.com/@BhediyaFiles (0 videos). Description set (English). Profile picture, banner and watermark prompts given. **Name to align** |
+| YouTube | Channel live: shown as **Bhediya Files** in YouTube search (2026-11-28; repo said Wolfy Files), https://www.youtube.com/@BhediyaFiles, 2 subs, 1 Short. Description set (English). Profile picture, banner and watermark prompts given. **Name to align** |
 | Published | **फ़ाइल 001: Mumbai Short 1** (uploaded). Next: फ़ाइल 002 Akola Short 1 |
 
 ## Done log
 - **2026-11-28:**
+  - Channel research page `analysis/channel-research.md` (owner brief: observed / inferred / unverified). YouTube check: @BhediyaFiles = channel ID from decision 29, now shown as **"Bhediya Files"**, 2 subs, 1 Short (= फ़ाइल 001 Mumbai, uploaded with an English title, 14 views).
+  - City scout `research/city-scout/` (5 research agents): 39 cities in 15 states, ranked by audience + content gap + story; competitor map. Top 5: Jabalpur, Saharanpur, Latur, Kanpur, Ranchi. No Hindi animated Shorts-first city-story channel found in the sample.
+  - Decision 38: block-safe Flow wording + refusal fix, evidence close-up shot (`evidence_close`), number in the hook, dates as their own beats, takeaway line, captions 1-5 words. Build checks added (library v10). Akola फ़ाइल 002 exempt; its Flow pack rebuilt (one "original characters" line added per prompt). Mumbai Shorts 2-3 now show the new warnings (fix before their Gate 1).
   - All branches merged into `main` (Mumbai Shorts pipeline + brand/studio docs + this session's tools); direction fixed (decision 30).
   - Repo cleanup (old Remotion engine, Delhi pilot removed).
   - Hindi quality kit: `skills/studio/hindi-script/STYLE.md`, `tools/hindi-lint.mjs`, `hindi-editor` agent; voice markup for the edge-tts fallback.
@@ -46,7 +49,7 @@ Rules: the current rulebook is `studio/PLAYBOOK.md`; decisions live in `studio/D
 | **2026-11-29** | Voice decision: ElevenLabs (needs a paid plan to publish, ~$5/month, owner approval) vs Flow's voice | Owner |
 | 2026-11-30 | If ElevenLabs: regenerate the 11 clips in the silent version (mouth closed); final render | Claude prompts, owner generates |
 | **2026-12-01** | **Publish फ़ाइल 001** (owner uploads; title, description and sources in `youtube.md`) | Owner |
-| 2026-12-01 → 07 | फ़ाइल 002–004 (next cities from `studio/TOPICS.md`: Mumbai, Jaipur, Daulatabad suggested) | Claude writes, owner generates |
+| 2026-12-01 → 07 | फ़ाइल 003–005: Mumbai Shorts 2-3 (fix decision-38 warnings first) or a top-ranked city from `research/city-scout/README.md` (owner picks; then `city-research` for the full fact sheet) | Claude writes, owner generates |
 | From 2026-12-08 | Steady cadence: 4 Shorts/week (Mon, Tue, Thu, Sat) | Both |
 | 2026-12 (after Gate 1) | Bhopal long video, about 8–9 min | Both |
 | 2027-01-31 | Old-rule YPP window closes (stretch goal only) | |

@@ -20,3 +20,5 @@
 | 2026-11-27 | style | 4 | Master style block first in every prompt + closing anchor; concrete rules for hands, skin and materials (owner saw style drift: painterly hand/wax); style key image attached to every shot |
 | 2026-11-27 | all characters | +1 | Prompts use display names (the wolf narrator, the king...) instead of IDs, after the ID was painted as text on a wall |
 | 2026-11-28 | AKOLA_RANI, AKOLA_RAJA | 1 | Generic folk-tale queen and king for the Akola Shorts (legend of Akolsingh); king's sword always sheathed |
+| 2026-11-28 | flow.block_safe | 1 | Block-safe wording (decision 38): `opening` line added to every Flow prompt ("original characters"), banned-word list checked by the build, refusal-fix steps (smallest change; a SUTRADHAR change goes into his lock for every shot) |
+| 2026-11-28 | narrator_shots.evidence_close | 1 | New evidence close-up: top-down ECU, SUTRADHAR's paw slides a brass magnifying glass over one line of a document; the real words go in `onscreen`. Mouth/face not in frame |
