@@ -7,3 +7,6 @@ __pycache__/
 renders/*/shorts/.work/
 # Flow clips, stills and voice takes for Shorts stay on the Mac (too big for git)
 assets/*/shorts/
+# Voice tests and unlicensed music stay on the Mac
+assets/_voice-tests/viraj/
+assets/music/**/*.mp3

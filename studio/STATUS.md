@@ -21,6 +21,7 @@ Rules: the current rulebook is `studio/PLAYBOOK.md`; decisions live in `studio/D
   - Hindi quality kit: `skills/studio/hindi-script/STYLE.md`, `tools/hindi-lint.mjs`, `hindi-editor` agent; voice markup for the edge-tts fallback.
   - Chrome-driven Flow runs: `flow/CHROME-PROMPTS.md`.
   - Akola: research (39 facts), long script (parked), Short 1 queen legend rebuilt with `/make-short akola` (ep 4, 167 words, 20 shots); characters AKOLA_RANI, AKOLA_RAJA added (library v9).
+  - Mac synced with `origin/main` (was 8 commits behind). Downloads filed (all gitignored, Mac only): Akola original take (76.2 s) → `assets/akola/shorts/short1-rani/voice-original-1.0x.mp3` (the 1.2x `voice.mp3` is still missing); Mumbai फ़ाइल 001 voice → `assets/mumbai/shorts/short1-dowry/voice.mp3`; three Viraj test takes → `assets/_voice-tests/viraj/`; "Suspense Thriller Music No Copyright" track → `assets/music/_unverified/` (source and licence unknown; not usable until verified).
 - **2026-11-27:**
   - Remotion removed.
   - Quiet Wolf analysed (`analysis/quiet-wolf.md`).
