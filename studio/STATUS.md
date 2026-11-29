@@ -16,7 +16,7 @@ Rules: the current rulebook is `studio/PLAYBOOK.md`; decisions live in `studio/D
 
 ## Done log
 - **2026-11-29:**
-  - [claude] `AGENTS.md` (shared rules + repo map for all AI agents), `GEMINI.md` pointer, `CLAUDE.md` now starts with the orientation rule. Overnight runs booked (23:45, 05:00, 10:10): Agar To Kya research + 10 Hindi reel scripts, no video, stop at 90% weekly usage.
+  - [claude] `AGENTS.md` (shared rules + repo map for all AI agents), `GEMINI.md` pointer, `CLAUDE.md` now starts with the orientation rule. Overnight runs booked (23:45, 05:00, 10:10): Agar To Kya research + 10 Hindi reel scripts, no video. Owner (late 29 Nov): stop at 95% weekly usage, agy drafts every reel file and Claude reviews, one hindi-editor pass for all reels at the end.
 - **2026-11-28:**
   - Channel research page `analysis/channel-research.md` (owner brief: observed / inferred / unverified). YouTube check: @BhediyaFiles = channel ID from decision 29, now shown as **"Bhediya Files"**, 2 subs, 1 Short (= फ़ाइल 001 Mumbai, uploaded with an English title, 14 views).
   - City scout `research/city-scout/` (5 research agents): 39 cities in 15 states, ranked by audience + content gap + story; competitor map. Top 5: Jabalpur, Saharanpur, Latur, Kanpur, Ranchi. No Hindi animated Shorts-first city-story channel found in the sample.
