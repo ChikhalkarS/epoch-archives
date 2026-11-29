@@ -1,5 +1,7 @@
 # Epoch Archive Studios - working rules for Claude
 
+- **Other AI agents work in this repo too. First read `AGENTS.md` and do its orientation steps** (`git pull --rebase`, `git status`, recent `git log --stat`, `ls`) before any work: folders may have moved or been added since your last session. Trust the repo over any path in docs or memory. Prefix commit messages with `[claude]`; add files by name, never someone else's untracked work.
+
 - **The rulebook is `studio/PLAYBOOK.md`** (brand, values, video and audio formats, language, gates). It wins over older files. Every new owner decision: dated row in `studio/DECISIONS.md` + update the playbook in the same commit. (`config/decisions.md` is frozen history.)
 - **Start of every session:** read `studio/STATUS.md` (what's done, what's due), `studio/PLAYBOOK.md` and `studio/DECISIONS.md`, then tell the owner in a few lines where we are and what's due next. **End of every session:** update `studio/STATUS.md` (dated done log + plan), then commit and push to `main`.
 - Role: director, writer, producer, editor. Owner only approves. Never publish or upload.
