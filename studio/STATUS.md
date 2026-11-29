@@ -57,7 +57,10 @@ Rules: the current rulebook is `studio/PLAYBOOK.md`; decisions live in `studio/D
 | 2027-03 | Start the ⚔️ wars playlist (`studio/VISION.md`) | |
 
 ## Open decisions (from `studio/DECISIONS.md`)
-0. **Align the brand name** (Wolfy Files vs Bhediya Files), then **pick the launch file** from `studio/TOPICS_ARCHIVE.md`.
+0. **Align the brand name** (YouTube now shows "Bhediya Files"; repo said Wolfy Files).
+0a. **Title language**: English (as फ़ाइल 001 was uploaded) or Hindi + English keywords (`config/channel.json`).
+0b. **Next city**: pick from the top 10 in `research/city-scout/README.md` (suggested: Jabalpur or Saharanpur), then Claude runs `city-research` for it.
+0c. Proposed skills (not built, owner to say yes): city-scout, hook/title check, fact-check agent before Gate 1.
 1. Gate 1: Bhopal long-video script.
 2. Voice for publishing: ElevenLabs (paid) or Flow's voice.
 3. Season 1 order: Indian cities only, or alternate India and world.
