@@ -48,6 +48,8 @@ Newest at the bottom. The file named in each row has the detail. Claude reads th
 
 | 38 | 2026-11-28 | Adopted five process ideas from an outside "product-truth" master prompt (its characters, set, topic and sign-off are NOT used): (1) block-safe Flow wording + refusal-fix routine, (2) one evidence close-up per Short, (3) story arc + one quotable takeaway line + a number in the hook, (4) dates/numbers as their own short beats, (5) captions 1-5 words. Build checks added; Akola फ़ाइल 002 exempt (approved and voiced before this rule) | `studio/PLAYBOOK.md` §3-5, `prompts/library.json` v10 |
 
+| 39 | 2026-11-29 | Claude may use the Antigravity CLI (`agy`) as a helper agent for bulky work (research scans, source hunting, first drafts) to save Claude usage. **Claude always reviews agy's work** (numbers re-run, sources opened, Hindi rewritten) and does all commits. Shared rules for all agents: `AGENTS.md` | `CLAUDE.md`, `AGENTS.md` |
+
 ## Open (waiting for the owner)
 - **One brand name everywhere** (channel name, description, banner, spoken welcome): Wolfy Files or Bhediya Files.
 - Gate 1 approval of the Bhopal long-video script (`episodes/ep01-bhopal-jheel/script_hi.md`).

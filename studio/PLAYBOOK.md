@@ -2,7 +2,7 @@
 
 **This page is the current rulebook. Read it before any work. If an older file says something different, this page wins.**
 Every new owner decision: add a dated row to `studio/DECISIONS.md` **and** update the matching section here in the same commit.
-Last updated: 2026-11-28 (decisions 30-38).
+Last updated: 2026-11-28 (decisions 30-39).
 
 ## 1. Brand
 | Item | Rule |
@@ -67,6 +67,7 @@ Last updated: 2026-11-28 (decisions 30-38).
 
 ## 9. Working rules for Claude
 - Owner approves; Claude never publishes or uploads.
+- Helper agent `agy` (Gemini) may do research scans and first drafts; Claude always reviews its work before use and does the commits (decision 39). All agents follow `AGENTS.md`.
 - Read state from files; start each session with `studio/STATUS.md`, this playbook and `studio/DECISIONS.md`.
 - End every session: update `studio/STATUS.md`, commit and **push to `main`**. No branches or PRs unless asked.
 - Replies short; max three questions, only when blocked. Ask before anything that costs money.

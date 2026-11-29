@@ -1,6 +1,7 @@
 # Epoch Archive Studios - working rules for Claude
 
 - **Other AI agents work in this repo too. First read `AGENTS.md` and do its orientation steps** (`git pull --rebase`, `git status`, recent `git log --stat`, `ls`) before any work: folders may have moved or been added since your last session. Trust the repo over any path in docs or memory. Prefix commit messages with `[claude]`; add files by name, never someone else's untracked work.
+- **Helper agent `agy` (owner, 2026-11-29):** Claude may hand bulky work (YouTube scans, topic lists, source hunting, first drafts) to the Antigravity CLI: `agy -p "<self-contained task>" --mode auto --print-timeout 1500s`, run in the background from the repo folder, one job per folder, never `--dangerously-skip-permissions`, agy never commits. **Claude always reviews its work** before using it: re-check numbers and sources, rewrite the Hindi, check `git status` for files it touched outside its folder.
 
 - **The rulebook is `studio/PLAYBOOK.md`** (brand, values, video and audio formats, language, gates). It wins over older files. Every new owner decision: dated row in `studio/DECISIONS.md` + update the playbook in the same commit. (`config/decisions.md` is frozen history.)
 - **Start of every session:** read `studio/STATUS.md` (what's done, what's due), `studio/PLAYBOOK.md` and `studio/DECISIONS.md`, then tell the owner in a few lines where we are and what's due next. **End of every session:** update `studio/STATUS.md` (dated done log + plan), then commit and push to `main`.
